@@ -18,7 +18,7 @@ The cost of composite veneers ranges from $250 to $1,500 per tooth, depending on
 
 Several factors influence the [dental veneers cost](https://yourhealthysmile.com.au/dental-veneers/). These factors include:
 
-**Material Quality: **The quality of the materials used for veneers can affect their cost. Higher-quality materials often come at a higher price point, as they offer better aesthetics, durability, and longevity.
+**Material Quality:** The quality of the materials used for veneers can affect their cost. Higher-quality materials often come at a higher price point, as they offer better aesthetics, durability, and longevity.
 
 **Laboratory Fees:** Porcelain veneers require the involvement of dental laboratories for fabrication, which adds to the overall cost. The fees associated with laboratory work can vary depending on the expertise and reputation of the dental laboratory.
 
